@@ -1,0 +1,52 @@
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@600,700,500&f[]=geist@400,500,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --grid: rgba(77, 140, 255, 0.07);
+}
+
+* { -webkit-font-smoothing: antialiased; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: #060c1a;
+  color: #eef2fb;
+  font-family: "Geist", system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+.font-display { font-family: "Clash Display", "Space Grotesk", sans-serif; }
+
+/* dotted grid backdrop */
+.grid-bg {
+  background-image: radial-gradient(var(--grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.glass {
+  background: rgba(15, 27, 61, 0.55);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(77, 140, 255, 0.14);
+}
+
+.glow {
+  box-shadow: 0 0 0 1px rgba(77,140,255,0.2), 0 20px 60px -20px rgba(37,99,235,0.5);
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, #eef2fb 20%, #4d8cff 60%, #ffb800 110%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+::selection { background: #ffb800; color: #060c1a; }
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #0a1228; }
+::-webkit-scrollbar-thumb { background: #16264f; border-radius: 6px; }

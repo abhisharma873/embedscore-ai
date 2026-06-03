@@ -53,14 +53,14 @@ export default function App() {
       <header className="sticky top-0 z-50 border-b border-electric-500/10 bg-navy-950/70 backdrop-blur-xl">
         <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
           <a href="#" className="flex items-center gap-2.5">
-            <div className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-electric-500 to-electric-600 font-display text-lg font-bold text-white glow">E</div>
-            <span className="font-display text-lg font-semibold tracking-tight">EmbedScore<span className="text-electric-400"> AI</span></span>
+            <div className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-electric-500 to-electric-600 font-display text-lg font-bold text-white glow">K</div>
+            <span className="font-display text-lg font-semibold tracking-tight">KitalKapital<span className="text-electric-400"> AI</span></span>
           </a>
           <div className="hidden items-center gap-7 md:flex">
             {nav.map(([l, h]) => (
               <a key={h} href={h} className="text-sm text-mist/65 transition hover:text-mist">{l}</a>
             ))}
-            <a href="#demo" className="rounded-full bg-electric-500 px-4 py-2 text-sm font-medium text-white transition hover:bg-electric-400">Check My EmbedScore</a>
+            <a href="#demo" className="rounded-full bg-electric-500 px-4 py-2 text-sm font-medium text-white transition hover:bg-electric-400">Check My KitalKapital</a>
           </div>
           <button className="md:hidden" onClick={() => setOpen((o) => !o)} aria-label="menu">
             {open ? <X /> : <Menu />}
@@ -71,7 +71,7 @@ export default function App() {
             {nav.map(([l, h]) => (
               <a key={h} href={h} onClick={() => setOpen(false)} className="block py-2.5 text-mist/70">{l}</a>
             ))}
-            <a href="#demo" onClick={() => setOpen(false)} className="mt-2 block rounded-full bg-electric-500 py-2.5 text-center font-medium text-white">Check My EmbedScore</a>
+            <a href="#demo" onClick={() => setOpen(false)} className="mt-2 block rounded-full bg-electric-500 py-2.5 text-center font-medium text-white">Check My KitalKapital</a>
           </div>
         )}
       </header>
@@ -87,19 +87,19 @@ export default function App() {
             </motion.h1>
             <motion.p variants={fade} initial="hidden" animate="show" custom={2}
               className="mt-6 max-w-xl text-lg leading-relaxed text-mist/65">
-              Millions of Filipinos earn online but stay invisible to banks. EmbedScore AI turns
+              Millions of Filipinos earn online but stay invisible to banks. KitalKapital AI turns
               digital business signals — sales, ratings, transactions — into instant working capital.
             </motion.p>
             <motion.div variants={fade} initial="hidden" animate="show" custom={3} className="mt-9 flex flex-wrap gap-3">
               <a href="#demo" className="group inline-flex items-center gap-2 rounded-full bg-electric-500 px-6 py-3.5 font-medium text-white transition hover:bg-electric-400 glow">
-                Check My EmbedScore <ArrowUpRight size={18} className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                Check My KitalKapital <ArrowUpRight size={18} className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
               <a href="#how" className="inline-flex items-center gap-2 rounded-full border border-electric-500/25 px-6 py-3.5 font-medium text-mist/80 transition hover:border-electric-400 hover:text-mist">
                 How it works
               </a>
             </motion.div>
             <motion.div variants={fade} initial="hidden" animate="show" custom={4} className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
-              {[["99.6%", "of PH businesses are MSMEs"], ["90.7%", "are micro-enterprises"], ["<60s", "to an EmbedScore"]].map(([n, l]) => (
+              {([ ["99.6%", "of PH businesses are MSMEs"], ["90.7%", "are micro-enterprises"], ["<60s", "to a KitalKapital"] ] as const).map(([n, l]) => (
                 <div key={l}>
                   <div className="font-display text-2xl font-bold text-signal-400">{n}</div>
                   <div className="text-xs text-mist/50">{l}</div>
@@ -117,7 +117,7 @@ export default function App() {
               <div className="mb-6 flex items-end gap-4">
                 <span className="font-display text-7xl font-bold text-gradient leading-none">82</span>
                 <div className="pb-2">
-                  <div className="text-sm text-mist/60">EmbedScore™</div>
+                  <div className="text-sm text-mist/60">KitalKapital™</div>
                   <div className="text-xs text-emerald-300">Excellent · low risk</div>
                 </div>
               </div>
@@ -177,7 +177,7 @@ export default function App() {
           {([
             [Plug, "Connect platforms", "Link Shopee, TikTok Shop, GCash, PayPal & Facebook in a few taps."],
             [Cpu, "AI analyzes activity", "We read sales, ratings, refunds, and revenue consistency in real time."],
-            [GaugeIcon, "Generate EmbedScore™", "A single 0–100 creditworthiness signal built from your real business."],
+            [GaugeIcon, "Generate KitalKapital™", "A single 0–100 creditworthiness signal built from your real business."],
             [BadgeCheck, "Get loan eligibility", "Receive instant, embedded loan offers matched to your capacity."],
           ] as const).map(([Icon, t, d], i) => (
             <motion.div key={t} variants={fade} initial="hidden" whileInView="show" viewport={{ once: true }} custom={i}
@@ -195,7 +195,7 @@ export default function App() {
       <Section id="demo" className="py-20">
         <motion.div variants={fade} initial="hidden" whileInView="show" viewport={{ once: true }} className="mb-10 text-center">
           <Eyebrow>Interactive demo</Eyebrow>
-          <h2 className="font-display text-4xl font-bold sm:text-5xl">Check your EmbedScore™</h2>
+          <h2 className="font-display text-4xl font-bold sm:text-5xl">Check your KitalKapital™</h2>
           <p className="mx-auto mt-3 max-w-xl text-mist/60">Move the sliders to see how real business signals turn into a credit decision.</p>
         </motion.div>
         <Demo />
@@ -238,7 +238,7 @@ export default function App() {
             </h2>
             <p className="mt-5 max-w-2xl text-mist/60">
               We believe earning online should be enough to be seen as creditworthy. By reading the signals
-              sellers already generate, EmbedScore AI replaces paperwork with proof of business — expanding
+              sellers already generate, KitalKapital AI replaces paperwork with proof of business — expanding
               access responsibly instead of monetizing vulnerability.
             </p>
             <div className="mt-8 grid gap-6 sm:grid-cols-3">
@@ -259,10 +259,10 @@ export default function App() {
           <motion.div variants={fade} initial="hidden" whileInView="show" viewport={{ once: true }}>
             <Eyebrow>Get in touch</Eyebrow>
             <h2 className="font-display text-4xl font-bold sm:text-5xl">Let's bring capital to your business.</h2>
-            <p className="mt-4 max-w-md text-mist/60">Partner with us, pilot EmbedScore on your platform, or just say hello.</p>
+            <p className="mt-4 max-w-md text-mist/60">Partner with us, pilot KitalKapital on your platform, or just say hello.</p>
             <div className="mt-8 space-y-4">
               <div className="flex items-center gap-3 text-mist/70"><MapPin size={18} className="text-electric-400" /> Makati City, Metro Manila</div>
-              <div className="flex items-center gap-3 text-mist/70"><Mail size={18} className="text-electric-400" /> hello@embedscore.ai</div>
+              <div className="flex items-center gap-3 text-mist/70"><Mail size={18} className="text-electric-400" /> hello@kitalkapital.ai</div>
             </div>
           </motion.div>
 
@@ -301,10 +301,10 @@ export default function App() {
       <footer className="border-t border-electric-500/10 py-10">
         <Section className="flex flex-col items-center justify-between gap-4 sm:flex-row">
           <div className="flex items-center gap-2.5">
-            <div className="grid h-8 w-8 place-items-center rounded-lg bg-electric-500 font-display font-bold text-white">E</div>
-            <span className="font-display font-semibold">EmbedScore<span className="text-electric-400"> AI</span></span>
+            <div className="grid h-8 w-8 place-items-center rounded-lg bg-electric-500 font-display font-bold text-white">K</div>
+            <span className="font-display font-semibold">KitalKapital<span className="text-electric-400"> AI</span></span>
           </div>
-          <p className="text-sm text-mist/40">© 2026 EmbedScore AI · Built for the Philippine digital economy</p>
+          <p className="text-sm text-mist/40">© 2026 KitalKapital AI · Built for the Philippine digital economy</p>
         </Section>
       </footer>
     </div>

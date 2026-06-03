@@ -29,7 +29,7 @@ function Gauge({ score, color }: { score: number; color: string }) {
         >
           {score}
         </motion.span>
-        <span className="font-mono text-xs uppercase tracking-[0.25em] text-mist/50">EmbedScore</span>
+        <span className="font-mono text-xs uppercase tracking-[0.25em] text-mist/50">KitalKapital</span>
       </div>
     </div>
   );
@@ -81,7 +81,7 @@ export default function Demo() {
           })}
         </div>
         <p className="mt-7 font-mono text-[11px] leading-relaxed text-mist/40">
-          Illustrative model. Real EmbedScore underwriting ingests live platform
+          Illustrative model. Real KitalKapital underwriting ingests live platform
           APIs (Shopee, TikTok Shop, GCash) and refund / dispute history.
         </p>
       </div>

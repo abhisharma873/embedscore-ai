@@ -1,4 +1,4 @@
-// EmbedScore™ alternative credit model
+// KitalKapital™ alternative credit model
 // Maps digital business signals -> 0-100 score, risk band, and a suggested loan.
 // Weights reflect what actually predicts repayment for micro-sellers:
 // revenue scale, transaction frequency (consistency proxy) and reputation.
